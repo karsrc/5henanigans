@@ -19,7 +19,7 @@ extends Node2D
 var roster = [
 	"VESSEL", 
 	"THE EXECUTIONER",
-	"GIRL OF STEEL",
+	"STRAW DOLL",
 	"THE KING OF CURSES", 
 	"10 SHADOWS", 
 	"THE CANNON",
@@ -161,7 +161,7 @@ func update_character_display():
 		else:
 			char_sprite.stop()
 		
-		if roster[current_idx] not in ["VESSEL", "GIRL OF STEEL", "THE EXECUTIONER"]:
+		if roster[current_idx] not in ["VESSEL", "THE EXECUTIONER"]:
 			char_sprite.self_modulate = Color("#090a14")
 		else:
 			char_sprite.self_modulate = Color(1, 1, 1, 1)
@@ -201,8 +201,6 @@ func _on_play_pressed():
 	var chosen_scene: PackedScene
 	if roster[current_idx] == "VESSEL":
 		chosen_scene = load("res://stuff/player.tscn")
-	elif roster[current_idx] == "GIRL OF STEEL":
-		chosen_scene = load("res://stuff/player_doll.tscn") 
 	elif roster[current_idx] == "THE EXECUTIONER":
 		chosen_scene = load("res://stuff/player_executioner.tscn")
 

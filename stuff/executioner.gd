@@ -30,7 +30,7 @@ var skill_3_cooldown: float = 5.0
 var is_leaping: bool = false
 
 # Ultimate: Come here Rika, give me everything.
-var max_ult_charge: int = 1000
+var max_ult_charge: int = 1000000
 var current_ult_charge: int = 0
 var is_awakened: bool = false
 var awakening_duration: float = 12.0
