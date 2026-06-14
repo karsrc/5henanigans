@@ -1,0 +1,22 @@
+## Shenanigans Update 1.1
+
+# [UI]:
+
+- Added Skill cooldown indication
+- Character selection screen shows the characters idle. For now you can see vessels and executioners.
+
+# [Vessel]: 
+- The Zone Overhaul
+- Cursed Enhancement
+
+# [THE EXECUTIONER]:
+- Added The Executioner character
+- Info about the character's skills is in README
+
+# [MISC]:
+- Added footstep particles
+- Added subtle hit particles
+- Changed some SFX
+- Changed the damage of some skills
+- Nerded the dash
+
