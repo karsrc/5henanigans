@@ -1,66 +1,48 @@
-# Shenanigans
+# Shenanigans — Domain Expansion & Gameplay Loop Update
 
 ![Hackatime Badge](https://hackatime.hackclub.com/api/v1/badge/U08SFQARGGY/karsrc/Shenanigans)
 
-Top-Down PvE game with fun characters.
+Top-Down Jujutsu Kaisen-inspired PvE action game.
 
 ## Features
-- Satisfying combat
-- Combo system
-- 2 enemies to fight against
-- Score System
-- Skills
-- Great graphic design
-- 2 Characters to choose from
+- **Domain Expansion (`E`)** with full-screen barrier shader, manga cut-in banners, and sure-hit effects:
+  - **VESSEL — Malevolent Shrine:** Rains guaranteed-hit *Cleave & Dismantle* slashes across curses while locking you into *The Zone*.
+  - **THE EXECUTIONER — Authentic Mutual Love:** Summons orbiting cursed blades, strikes enemies with *Jacob's Ladder* energy pillars, halves skill cooldowns, and grants passive RCT healing.
+- **Natural Black Flash (`Kokusen`) & Manji Parry:** 3rd combo hits have a chance to trigger a Black Flash; parrying with Manji Kick guarantees your next punch is a Black Flash!
+- **Complete Wave & Boss Gameplay Loop:** Escalating waves of curses, **Special Grade Curse Bosses** every 3rd wave (with boss health bar & AoE shockwave slams), wave-clear bonuses, and **Game Over** run summary with persistent High Score.
+- **Cursed Pickups:** Enemies drop Medkits (`+1 Heart`), Cursed Brews (`+CE & Speed Boost`), and Cursed Coins (`+Score`).
+- **Jujutsu Grade Combo Rank:** Build combos to climb from `GRADE 4` to `SPECIAL GRADE` for up to `2.5x` score multiplier.
+- **Live Skill Cooldown Hotbar & BGM:** Real-time skill/Domain readiness HUD and looping music (`M` to mute).
 
 ## Controls
-- 1: Skill 1 
-- 2: Skill 2
-- 3: Skill 3
-- R: Special Skill
-- G: Ultimate
-- M1: Punch
-- Q: Dash
-- Shift: Run
-- CTRL: Run
-- W: Walk forward
-- S: Walk Backwards
-- D: Walk right
-- A: Walk left
-- Mouse: Let's the player control the crosshair, which the character stares at
+- `1`: Skill 1
+- `2`: Skill 2
+- `3`: Skill 3
+- `R`: Special Skill (Manji Kick / Reversed Cursed Technique)
+- `G`: Ultimate (The Zone / Come, Rika)
+- `E`: **Domain Expansion** (usable at 100% Ult or during Awakening >= 50%)
+- `M1`: Attack Combo
+- `Q`: Dash
+- `F`: Block
+- `Shift` / `Ctrl`: Sprint
+- `W A S D`: Move
+- `M`: Mute / Unmute Music
+- `Mouse`: Aim crosshair
 
 ## Classes
 
-VESSEL - Rushdown
-EXECUTIONER - Controller
+### VESSEL — Rushdown
+- **Skill 1 — Barrage:** Rapid flurry of punches while holding `1`.
+- **Skill 2 — Cursed Enhancement:** Drains Cursed Energy for enhanced damage, knockback, and `_ce` animations.
+- **Skill 3 — Knife Leap:** Lunges through enemies, dealing damage and stunning them.
+- **R Special — Manji Kick:** Situational parry that counters attackers and guarantees a **Black Flash** on your next punch.
+- **G Ultimate — The Zone:** Every punch lands as a Black Flash, boosting damage and healing 0.5 heart per hit.
+- **E Domain Expansion — Malevolent Shrine:** Sure-hit *Cleave & Dismantle* slashes rain across the arena + full *The Zone* empowerment.
 
-## Skills
-
-VESSEL:
-- Skill 1: Barrage - Lets out a fury of punches while holding (Skill 1), the moment player lets go of the button, it stops
-- Skill 2: Cursed Enhancement - Gives the player a temporary damage buff
-- Skill 3: Knife Run - Makes the player run in the direction of his crosshair, at the same time dealing damage to enemies standing in his way
-- R Special: Manji Kick - It's a situational parry, that let's the player get out of a tough situation
-- Ultimate: The Zone - Puts the player into a state where every punch results in a black flash, which buffs his damage and returns 0.5 of a heart
-
-THE EXECUTIONER:
-- Skill 1: Energy Blast - Let's out a wave of energy in the direction of their crosshair
-- Skill 2: Energy Pressure Wave - Makes a massive explosion dealing 60 damage, but it requires wind-up, so be careful!
-- Skill 3: Energy Surge Dash - Transport move, gives the player a huge boost in speed in the direction of their crosshair. 
-- R Special: Reversed Cursed Technique - Player heals, though it costs 25% of their ultimate gauge. (WORK IN PROGRESS, NOT ENABLED RIGHT NOW)
-- Ultimate: Come, Rika - Work In Progress!
-
-## Combo
-While punching with M1, each punch deals more and more damage. You are able to switch between enemies and still hit bigger damage, f.ex. if you attack 1 enemy 2 times, and switch to another on the third, the second curse will get the buffed damage from the combo
-
-## How to play
-- Go to [the website](https://karsrc.github.io/5henanigans/)
-- Best experience when playing fullscreen!
-
-## Planned updates
-- Add characters, that are currently listed on the main menu
-- Add a gameplay loop
-
-## AI disclaimer
-AI has been used to help with the more challenging parts of the project, like the shader and main menu.
-AI Was used less than 30% of the total time of the project development.
+### THE EXECUTIONER — Controller
+- **Skill 1 — Energy Blast:** Fires a piercing wave of cursed energy toward the crosshair.
+- **Skill 2 — Energy Pressure Wave:** Heavy wind-up AoE explosion dealing massive damage.
+- **Skill 3 — Energy Surge Dash:** High-speed cursed energy burst dash.
+- **R Special — Reversed Cursed Technique (RCT):** Spends 25% of your Ult gauge to heal 1 full heart.
+- **G Ultimate — Come, Rika:** Summons an orbiting Rika cursed spirit that automatically blasts nearby curses while empowering your slashes.
+- **E Domain Expansion — Authentic Mutual Love:** Orbiting spectral blades, sure-hit *Jacob's Ladder* pillars, 2x faster skill cooldowns, and passive RCT regeneration.
